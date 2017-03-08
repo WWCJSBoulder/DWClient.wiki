@@ -7,10 +7,12 @@ This is an attempt to create a React Native [Dreamwidth](http://dreamwidth.org/)
 * Testing (Jest?)
 * CSS framework (SASS? LESS?)
 * Look into API usage-- if we have our own api service, we can make it very easy to switch out the current API for a future API, potentially
+* Git usage and release strategies
+* Documentation (JSDocs?)
 
 ### Roadmap:
 
-Phase 1:
+Release 1:
 
 Create client using TDD that can log in a single user and display their reading filters with a clean and fast interface.
 

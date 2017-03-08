@@ -1,4 +1,4 @@
-This is an attempt to create a React Native [Dreamwidth](http://dreamwidth.org/) client.
+This is an attempt to create a React Native [Dreamwidth](http://dreamwidth.org/) client.  While there's already several attempted clients, nothing to my knowledge has been released, and most focus on either Android or iOS and are not easily ported to the other.
 
 ### Technical Project Setup Items:
 
@@ -6,7 +6,7 @@ This is an attempt to create a React Native [Dreamwidth](http://dreamwidth.org/)
 * React Native
 * Testing (Jest?)
 * CSS framework (SASS? LESS?)
-* Look into API usage-- if we have our own api service, we can make it very easy to switch out the current API for a future API, potentially
+* Look into API usage-- if we have our own api service, we can make it very easy to switch out the current API for a future API, potentially, may want to think about [web scraping instead of using the old API](https://dwim.dreamwidth.org/739.html), see also [node web scraping with javascript](https://egghead.io/playlists/node-web-scraping-with-javascript?utm_content=buffer4d13e&utm_medium=social&utm_source=twitter.com&utm_campaign=buffer)
 * Git usage and release strategies
 * Documentation (JSDocs?)
 

@@ -2,6 +2,7 @@ This is an attempt to create a React Native [Dreamwidth](http://dreamwidth.org/)
 
 ### Technical Project Setup Items:
 
+* Spike on [Pepperoni](https://github.com/futurice/pepperoni-app-kit)
 * Vagrant dev environment?
 * React Native
 * Testing (Jest?)
